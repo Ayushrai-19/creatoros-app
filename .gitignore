@@ -42,3 +42,4 @@ next-env.d.ts
 
 node_modules/
 .env
+git remote add origin https://github.com/Ayushrai-19/creatoros-app.git
